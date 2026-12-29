@@ -470,6 +470,25 @@ Q3-Q4.
 
 ---
 
+## Reconcile late changes before sharing the deck
+
+When a monthly actual changes, record the metric, period, source cell, old and new values, and owner. Recheck the quarterly total and the decision it supports.
+
+**Practice with a revised June figure** — Use the [sample monthly slides](https://raw.githubusercontent.com/zuythu3-sudo/slidepeel/4f38c83d39e1085cb99a27a1b5d84ea2bf35ccdf/examples/relay.pptx) and [revised workbook](https://raw.githubusercontent.com/zuythu3-sudo/slidepeel/4f38c83d39e1085cb99a27a1b5d84ea2bf35ccdf/examples/june.xlsx), or work from the figures below.
+
+April and May shipments were 2,620 and 2,450 orders. June was revised from 3,840 to 5,260. The quarterly target was 10,000 orders. Support also logged 3,840 tickets. Would you still report a missed target?
+
+| Check | Expected result |
+|---|---|
+| Source | Confirm the Orders header and Jun row before using Sheet1!B7. |
+| Slides | Update the headline, chart and June table cell. Reopen the deck and use Edit Data to verify the chart's underlying value. |
+| Control | Support tickets stay at 3,840. A global replacement would corrupt this metric. |
+| Decision | Q2 shipments move from 8,910 to 10,330. Revise the summary from 1,090 below target to 330 above it. |
+
+The fictional exercise and sample files were contributed by the SlidePeel project with AI assistance.
+
+---
+
 # QBR Slide Structure
 
 Recommended presentation:
